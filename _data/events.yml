@@ -20,9 +20,28 @@ events:
   - title: Fundraiser pick-up after class
     date: 2026-11-10
     category: fundraiser
-  - title: Christmas Program
+  - title: Pajama Movie Night & Grinchmas Raffle
+    image: /images/events/pajama-movie-night-2026.jpg
+    image_alt: "Flyer: Pajama Movie Night & Grinchmas Raffle"
+    date: 2026-12-12
+    start_time: 2:00 pm
+    category: event
+    location: The Hoosier Theater, 1335 119th St, Whiting, IN 46394
+    description: "A special showing of The Grinch for all children of St. George and St. Demetrios, including Greek School students and Hope/Faith/Joy/Jr. and Sr. GOYA. Free admission, with popcorn, drinks, candy and Grinch-themed raffle baskets. Every child who attends receives one free raffle ticket; additional tickets are $1 each or 6 for $5. Wear your favorite pajamas! For more information, contact Angela at greekschool@stgeorgenwi.org."
+  - title: Christmas Pageant Practice
+    image: /images/events/christmas-pageant-practice-2026.jpg
+    image_alt: "Flyer: Christmas Pageant Practice"
+    date: 2026-12-18
+    start_time: 6:00 pm
+    category: program
+    description: Practice for the Church and Greek School Christmas Pageant.
+  - title: Nativity Pageant (Christmas Program)
+    image: /images/events/nativity-pageant-2026.jpg
+    image_alt: "Flyer: Nativity Pageant (Christmas Program)"
     date: 2026-12-20
     category: program
+    location: St. George Greek Orthodox Church, Schererville
+    description: The Church School and Greek School Nativity Pageant.
   - title: Nativity of our Lord & Savior Jesus Christ
     date: 2026-12-25
     category: feast

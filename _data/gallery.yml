@@ -1,6 +1,24 @@
 intro: Moments from our classes, programs and celebrations.
 visible_count: 12
 photos:
+  - image: /images/gallery/photo-35.jpg
+    thumb: /images/gallery/thumbs/photo-35.jpg
+    caption: "Christmas wishes from our students: joy, health and happiness"
+    caption_el: "Χριστουγεννιάτικες ευχές από τους μαθητές μας: χαρά, υγεία, ευτυχία"
+    category: ""
+    show_in_gallery: true
+  - image: /images/gallery/photo-36.jpg
+    thumb: /images/gallery/thumbs/photo-36.jpg
+    caption: "The four Grinchmas raffle baskets for the Pajama Movie Night"
+    caption_el: "Τα τέσσερα καλάθια της χριστουγεννιάτικης λαχειοφόρου για τη βραδιά κινηματογράφου με πιτζάμες"
+    category: ""
+    show_in_gallery: true
+  - image: /images/gallery/photo-37.jpg
+    thumb: /images/gallery/thumbs/photo-37.jpg
+    caption: "Grinchmas raffle: what is in each basket, and tickets at $1 each or 6 for $5"
+    caption_el: "Λαχειοφόρος: τι περιέχει κάθε καλάθι· λαχνοί 1 $ ο ένας ή 6 για 5 $"
+    category: ""
+    show_in_gallery: true
   - image: /images/gallery/photo-34.jpg
     thumb: /images/gallery/thumbs/photo-34.jpg
     caption: "Our Christmas display with the traditional boat (karavaki) and an icon of St. Nicholas"

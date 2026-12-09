@@ -128,7 +128,7 @@
     var b = parse(ev.end_date); if (b == null || b < a) b = a;
     var cat = CATS[ev.category] ? ev.category : 'event';
     if (cat === 'closure') cat = 'holiday';
-    var item = { cat: cat, title: val(ev.title), time: timeText(ev.start_time, ev.end_time), location: val(ev.location), desc: val(ev.description), link: val(ev.link), attachment: val(ev.attachment), dateLabel: val(ev.date_label), start: a, end: b, upcoming: !ev.hide_from_upcoming };
+    var item = { cat: cat, title: val(ev.title), time: timeText(ev.start_time, ev.end_time), location: val(ev.location), desc: val(ev.description), link: val(ev.link), attachment: val(ev.attachment), image: val(ev.image), imageAlt: val(ev.image_alt), dateLabel: val(ev.date_label), start: a, end: b, upcoming: !ev.hide_from_upcoming };
     for (var n = a; n <= b; n++) add(n, item);
     upcomingPool.push(item);
   });
@@ -194,6 +194,7 @@
       (range ? '<span class="ev-meta">' + esc(range) + '</span>' : '') +
       (!compact && i.desc ? '<span class="ev-desc">' + esc(i.desc) + '</span>' : '') +
       (!compact && links ? '<span class="ev-links">' + links + '</span>' : '') +
+      (!compact && i.image ? '<a class="ev-flyer" href="' + esc(i.image) + '" target="_blank" rel="noopener"><img src="' + esc(i.image) + '" alt="' + esc(i.imageAlt || ('Flyer: ' + i.title)) + '" loading="lazy" decoding="async"><span>View the flyer full size</span></a>' : '') +
       '</li>';
   }
 

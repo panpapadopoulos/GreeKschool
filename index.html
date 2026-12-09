@@ -107,7 +107,7 @@
       {%- assign a = news[idx] -%}
       {%- assign type = a.type | default: "general" -%}
       <article class="news-item{% if a.important %} important{% endif %}{% if a.image and a.image != '' %} has-image{% endif %}" data-start="{{ a.date | date: '%Y-%m-%d' }}" data-end="{{ a.expires | date: '%Y-%m-%d' }}"{% if a.language == "el" %} lang="el"{% endif %}>
-        {%- if a.image and a.image != "" %}<img src="{{ a.image }}" alt="{{ a.image_alt | default: '' }}" loading="lazy">{% endif %}
+        {%- if a.image and a.image != "" %}<a class="news-img" href="{{ a.image }}" target="_blank" rel="noopener"><img src="{{ a.image }}" alt="{{ a.image_alt | default: '' }}" loading="lazy"></a>{% endif %}
         <div>
           <div class="news-meta">
             {%- if a.important %}<span class="flag">Important</span>{% endif %}
@@ -253,7 +253,7 @@
         {%- capture meta -%}{% if e.start_time and e.start_time != "" %}{{ e.start_time }}{% if e.end_time and e.end_time != "" %} – {{ e.end_time }}{% endif %}{% elsif e.time and e.time != "" %}{{ e.time }}{% endif %}{% if e.location and e.location != "" %}{% if e.start_time and e.start_time != "" %} · {% endif %}{{ e.location }}{% endif %}{%- endcapture -%}
         {%- assign meta = meta | strip -%}
         {%- assign desc = e.description | default: e.note -%}
-        {%- capture extra -%}{% if meta != "" %}{{ meta }}{% endif %}{% if desc and desc != "" %}{% if meta != "" %}<br>{% endif %}{{ desc }}{% endif %}{% if e.attachment and e.attachment != "" %} <a href="{{ e.attachment }}" target="_blank" rel="noopener">Details (PDF)</a>{% endif %}{% if e.link and e.link != "" %} <a href="{{ e.link }}" target="_blank" rel="noopener">More information</a>{% endif %}{%- endcapture -%}
+        {%- capture extra -%}{% if meta != "" %}{{ meta }}{% endif %}{% if desc and desc != "" %}{% if meta != "" %}<br>{% endif %}{{ desc }}{% endif %}{% if e.attachment and e.attachment != "" %} <a href="{{ e.attachment }}" target="_blank" rel="noopener">Details (PDF)</a>{% endif %}{% if e.link and e.link != "" %} <a href="{{ e.link }}" target="_blank" rel="noopener">More information</a>{% endif %}{% if e.image and e.image != "" %} <a href="{{ e.image }}" target="_blank" rel="noopener">Flyer</a>{% endif %}{%- endcapture -%}
         {%- assign extra = extra | strip -%}
         {%- if src == "c" -%}
           {%- case e.type -%}{%- when "extra_class" -%}{%- assign tagc = "extra" -%}{%- assign tagl = "Extra Class" -%}{%- when "holiday" -%}{%- assign tagc = "holiday" -%}{%- assign tagl = "Holiday · No Classes" -%}{%- else -%}{%- assign tagc = "closure" -%}{%- assign tagl = "No Classes" -%}{%- endcase -%}

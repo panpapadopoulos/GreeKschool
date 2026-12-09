@@ -170,6 +170,15 @@ content:
                 label: Attachment (optional)
                 type: file
                 options: { media: documents }
+              - name: image
+                label: Flyer or picture (optional)
+                description: Shown in the calendar when someone clicks the day, and linked from the list. JPG or PNG.
+                type: image
+                options: { media: images, path: images/events }
+              - name: image_alt
+                label: Flyer description (for screen readers)
+                description: e.g. "Flyer for the Christmas Pageant"
+                type: string
               - name: link
                 label: Web link (optional)
                 description: A full address starting with https://
