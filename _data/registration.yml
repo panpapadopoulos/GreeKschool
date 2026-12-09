@@ -14,7 +14,7 @@ tuition:
     unit: first child
     details: $350 for each additional child
     note: ""
-form_pdf: /registration-form.pdf
+form_pdf: /assets/documents/registration-form.pdf
 form_label: Download Enrollment Form
 steps:
   - title: Fill out the form

@@ -1,8 +1,9 @@
 """Shrink photos uploaded through the CMS so the website stays fast.
 
-Run by .github/workflows/optimize-images.yml whenever images are added under
-assets/uploads/. Photos wider or taller than MAX_SIDE are resized and JPEGs are
-re-saved at good quality. EXIF data (including GPS location) is removed.
+Run by .github/workflows/optimize-images.yml with the photos that a push ADDED
+under images/ (existing photos are never touched). Arguments may be files or
+folders. Photos wider or taller than MAX_SIDE are resized and JPEGs are re-saved
+at good quality. EXIF data (including GPS location) is removed.
 Files that are already small are left untouched.
 """
 import sys
@@ -12,10 +13,13 @@ from PIL import Image, ImageOps
 
 MAX_SIDE = 1600
 MAX_BYTES = 450_000
-ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "assets/uploads")
+targets = []
+for arg in sys.argv[1:] or ["images/uploads"]:
+    p = Path(arg)
+    targets += sorted(p.rglob("*")) if p.is_dir() else ([p] if p.is_file() else [])
 
 changed = 0
-for path in sorted(ROOT.rglob("*")):
+for path in targets:
     if path.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
         continue
     size = path.stat().st_size

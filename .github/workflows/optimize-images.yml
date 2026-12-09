@@ -8,7 +8,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "assets/uploads/**"
+      - "images/**"
   workflow_dispatch:
 
 permissions:
@@ -23,17 +23,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install --quiet "Pillow==11.0.0"
-      - run: python scripts/optimize_images.py assets/uploads
+      - name: Shrink only the photos this push added
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then echo "No previous commit to compare with"; exit 0; fi
+          git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- images | grep -iE '\.(jpe?g|png|webp)$' > added.txt || true
+          echo "Added photos:"; cat added.txt
+          if [ -s added.txt ]; then xargs -d '\n' -a added.txt python scripts/optimize_images.py; fi
+          rm -f added.txt
       - name: Commit smaller images
         run: |
           if git diff --quiet; then echo "Nothing to commit"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/uploads
+          git add images
           git commit -m "Optimize uploaded images"
           git pull --rebase
           git push

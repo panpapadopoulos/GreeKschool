@@ -1,6 +1,12 @@
 intro: Moments from our classes, programs and celebrations.
 visible_count: 12
 photos:
+  - image: /images/gallery/photo-34.jpg
+    thumb: /images/gallery/thumbs/photo-34.jpg
+    caption: "Our Christmas display with the traditional boat (karavaki) and an icon of St. Nicholas"
+    caption_el: "Η χριστουγεννιάτικη γωνιά μας με το καραβάκι και την εικόνα του Αγίου Νικολάου"
+    category: ""
+    show_in_gallery: true
   - image: /images/gallery/photo-32.jpg
     thumb: /images/gallery/thumbs/photo-32.jpg
     caption: "Students at the OXI Day program"

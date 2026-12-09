@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "assets/uploads/**"
+      - "images/**"
       - "assets/documents/**"
   workflow_dispatch:
 
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Only allowed file types
         run: |
-          bad=$(find assets/uploads assets/documents -type f \
+          bad=$(find images assets/documents -type f \
             ! -name '.gitkeep' \
             ! -iname '*.jpg' ! -iname '*.jpeg' ! -iname '*.png' ! -iname '*.webp' \
             ! -iname '*.pdf' ! -iname '*.docx' ! -iname '*.xlsx' 2>/dev/null || true)

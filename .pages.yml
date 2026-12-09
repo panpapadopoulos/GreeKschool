@@ -10,8 +10,9 @@ settings:
 media:
   - name: images
     label: Images
-    input: assets/uploads
-    output: /assets/uploads
+    # All site photos live under images/ (gallery, faculty, uploads), so existing photos validate.
+    input: images
+    output: /images
     # Explicit list: no SVG (SVG files can contain scripts), no HTML, no executables.
     extensions: [jpg, jpeg, png, webp]
     rename: safe
@@ -86,7 +87,7 @@ content:
             label: Picture (optional)
             description: Public as soon as you upload it. Only photos of students whose families consented, faces blurred.
             type: image
-            options: { media: images }
+            options: { media: images, path: images/uploads }
           - name: image_alt
             label: Picture description (for screen readers)
             type: string
@@ -699,12 +700,12 @@ content:
             description: Large photos are resized and their location data removed automatically after upload.
             type: image
             required: true
-            options: { media: images, path: assets/uploads/gallery }
+            options: { media: images, path: images/gallery }
           - name: thumb
             label: Thumbnail (optional)
             description: Leave empty; the photo above is used.
             type: image
-            options: { media: images }
+            options: { media: images, path: images/gallery/thumbs }
           - name: caption
             label: Caption in English (optional, no student names)
             type: string
@@ -744,7 +745,7 @@ content:
         label: Group photograph
         description: Upload a new group photo to replace it. A wide photo with everyone in one row works best.
         type: image
-        options: { media: images, path: assets/uploads }
+        options: { media: images, path: images/faculty }
       - name: photo_alt
         label: Photo description (for screen readers)
         type: string
