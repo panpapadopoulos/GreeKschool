@@ -5,35 +5,44 @@ announcements:
     language: en
     date: 2026-12-09
     expires: 2026-12-12
-    body: |-
-      All children of St. George and St. Demetrios, including Greek School students and Hope/Faith/Joy/Jr. and Sr. GOYA, are invited to a special showing of **The Grinch** on **Saturday, December 12 at 2:00 p.m.** at the Hoosier Theater, 1335 119th St, Whiting.
+    body: >-
+      All children of St. George and St. Demetrios, including Greek School
+      students and Hope/Faith/Joy/Jr. and Sr. GOYA, are invited to a special
+      showing of **The Grinch** on **Saturday, December 12 at 2:00 p.m.** at the
+      Hoosier Theater, 1335 119th St, Whiting.
 
-      Admission is free, and there will be popcorn, drinks, candy and Grinch-themed raffle baskets. Every child who attends receives one free raffle ticket; additional tickets are $1 each or 6 for $5. Wear your favorite pajamas!
 
-      For more information, contact Angela at greekschool@stgeorgenwi.org.
+      Admission is free, and there will be popcorn, drinks, candy and
+      Grinch-themed raffle baskets. Every child who attends receives one free
+      raffle ticket; additional tickets are $1 each or 6 for $5. Wear your
+      favorite pajamas!
+
+
+      Raffle Tickets:
+      https://www.zeffy.com/en-US/ticketing/grinch-movie-basket-raffle
     image: /images/events/pajama-movie-night-2026.jpg
-    image_alt: "Flyer: Pajama Movie Night, The Grinch, Saturday December 12 at 2 pm at the Hoosier Theater"
-    attachment: ""
-    attachment_label: ""
+    image_alt: >-
+      Flyer: Pajama Movie Night, The Grinch, Saturday December 12 at 2 pm at the
+      Hoosier Theater
   - title: Christmas Pageant Practice
     type: event
     important: false
     language: en
     date: 2026-12-09
     expires: 2026-12-18
-    body: Please join the Church and Greek School for a **Christmas Pageant practice** on **Friday, December 18 at 6:00 p.m.**
+    body: >-
+      Please join the Church and Greek School for a **Christmas Pageant
+      practice** on **Friday, December 18 at 6:00 p.m.**
     image: /images/events/christmas-pageant-practice-2026.jpg
     image_alt: "Flyer: Christmas Pageant practice, Friday December 18 at 6 pm"
-    attachment: ""
-    attachment_label: ""
   - title: Nativity Pageant
     type: celebration
     important: false
     language: en
     date: 2026-12-09
     expires: 2026-12-20
-    body: The Church School and Greek School **Nativity Pageant** will take place on **December 20** at St. George Greek Orthodox Church, Schererville.
+    body: >-
+      The Church School and Greek School **Nativity Pageant** will take place on
+      **December 20** at St. George Greek Orthodox Church, Schererville.
     image: /images/events/nativity-pageant-2026.jpg
     image_alt: "Flyer: Church School and Greek School Nativity Pageant, December 20"
-    attachment: ""
-    attachment_label: ""
