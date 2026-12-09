@@ -5,215 +5,173 @@ photos:
     thumb: /images/gallery/thumbs/photo-35.jpg
     caption: "Christmas wishes from our students: joy, health and happiness"
     caption_el: "Χριστουγεννιάτικες ευχές από τους μαθητές μας: χαρά, υγεία, ευτυχία"
-    category: ""
-    show_in_gallery: true
-  - image: /images/gallery/photo-36.jpg
-    thumb: /images/gallery/thumbs/photo-36.jpg
-    caption: "The four Grinchmas raffle baskets for the Pajama Movie Night"
-    caption_el: "Τα τέσσερα καλάθια της χριστουγεννιάτικης λαχειοφόρου για τη βραδιά κινηματογράφου με πιτζάμες"
-    category: ""
-    show_in_gallery: true
-  - image: /images/gallery/photo-37.jpg
-    thumb: /images/gallery/thumbs/photo-37.jpg
-    caption: "Grinchmas raffle: what is in each basket, and tickets at $1 each or 6 for $5"
-    caption_el: "Λαχειοφόρος: τι περιέχει κάθε καλάθι· λαχνοί 1 $ ο ένας ή 6 για 5 $"
-    category: ""
     show_in_gallery: true
   - image: /images/gallery/photo-34.jpg
     thumb: /images/gallery/thumbs/photo-34.jpg
-    caption: "Our Christmas display with the traditional boat (karavaki) and an icon of St. Nicholas"
-    caption_el: "Η χριστουγεννιάτικη γωνιά μας με το καραβάκι και την εικόνα του Αγίου Νικολάου"
-    category: ""
+    caption: >-
+      Our Christmas display with the traditional boat (karavaki) and an icon of
+      St. Nicholas
+    caption_el: >-
+      Η χριστουγεννιάτικη γωνιά μας με το καραβάκι και την εικόνα του Αγίου
+      Νικολάου
     show_in_gallery: true
   - image: /images/gallery/photo-32.jpg
     thumb: /images/gallery/thumbs/photo-32.jpg
-    caption: "Students at the OXI Day program"
-    caption_el: "Οι μαθητές μας στη γιορτή της 28ης Οκτωβρίου"
-    category: ""
+    caption: Students at the OXI Day program
+    caption_el: Οι μαθητές μας στη γιορτή της 28ης Οκτωβρίου
     show_in_gallery: true
   - image: /images/gallery/photo-31.jpg
     thumb: /images/gallery/thumbs/photo-31.jpg
-    caption: "Flags in hand, ready for the OXI Day program"
-    caption_el: "Με τις σημαίες στο χέρι, έτοιμοι για τη γιορτή του ΟΧΙ"
-    category: ""
+    caption: Flags in hand, ready for the OXI Day program
+    caption_el: Με τις σημαίες στο χέρι, έτοιμοι για τη γιορτή του ΟΧΙ
     show_in_gallery: true
   - image: /images/gallery/photo-33.jpg
     thumb: /images/gallery/thumbs/photo-33.jpg
-    caption: "Our flag bearers with the American and Greek flags"
-    caption_el: "Οι σημαιοφόροι μας με την αμερικανική και την ελληνική σημαία"
-    category: ""
+    caption: Our flag bearers with the American and Greek flags
+    caption_el: Οι σημαιοφόροι μας με την αμερικανική και την ελληνική σημαία
     show_in_gallery: true
   - image: /images/gallery/photo-26.jpg
     thumb: /images/gallery/thumbs/photo-26.jpg
-    caption: "Writing «ΟΧΙ» in class for OXI Day"
-    caption_el: "Γράφουμε «ΟΧΙ» στην τάξη για την 28η Οκτωβρίου"
-    category: ""
+    caption: Writing «ΟΧΙ» in class for OXI Day
+    caption_el: Γράφουμε «ΟΧΙ» στην τάξη για την 28η Οκτωβρίου
     show_in_gallery: true
   - image: /images/gallery/photo-27.jpg
     thumb: /images/gallery/thumbs/photo-27.jpg
-    caption: "Celebrating OXI Day in the classroom"
-    caption_el: "Γιορτάζουμε το ΟΧΙ μέσα στην τάξη"
-    category: ""
+    caption: Celebrating OXI Day in the classroom
+    caption_el: Γιορτάζουμε το ΟΧΙ μέσα στην τάξη
     show_in_gallery: true
   - image: /images/gallery/photo-28.jpg
     thumb: /images/gallery/thumbs/photo-28.jpg
-    caption: "Our faculty at the OXI Day program"
-    caption_el: "Οι εκπαιδευτικοί μας στη γιορτή της 28ης Οκτωβρίου"
-    category: ""
+    caption: Our faculty at the OXI Day program
+    caption_el: Οι εκπαιδευτικοί μας στη γιορτή της 28ης Οκτωβρίου
     show_in_gallery: true
   - image: /images/gallery/photo-29.jpg
     thumb: /images/gallery/thumbs/photo-29.jpg
-    caption: "Greek Flag Day, October 27"
-    caption_el: "27 Οκτωβρίου, Ημέρα της Ελληνικής Σημαίας"
-    category: ""
+    caption: Greek Flag Day, October 27
+    caption_el: 27 Οκτωβρίου, Ημέρα της Ελληνικής Σημαίας
     show_in_gallery: true
   - image: /images/gallery/photo-30.jpg
     thumb: /images/gallery/thumbs/photo-30.jpg
-    caption: "The stage set for the OXI Day program"
-    caption_el: "Η σκηνή έτοιμη για τη γιορτή του ΟΧΙ"
-    category: ""
+    caption: The stage set for the OXI Day program
+    caption_el: Η σκηνή έτοιμη για τη γιορτή του ΟΧΙ
     show_in_gallery: true
   - image: /images/gallery/photo-01.jpg
     thumb: /images/gallery/thumbs/photo-01.jpg
-    caption: "Marching with our school banner in Chicago"
-    caption_el: "Με το λάβαρο του σχολείου μας στους δρόμους του Σικάγου"
-    category: ""
+    caption: Marching with our school banner in Chicago
+    caption_el: Με το λάβαρο του σχολείου μας στους δρόμους του Σικάγου
     show_in_gallery: true
   - image: /images/gallery/photo-02.jpg
     thumb: /images/gallery/thumbs/photo-02.jpg
-    caption: "Students on stage with their «ΟΧΙ» gift bags"
-    caption_el: "Οι μαθητές στη σκηνή με τις τσάντες τους «ΟΧΙ»"
-    category: ""
+    caption: Students on stage with their «ΟΧΙ» gift bags
+    caption_el: Οι μαθητές στη σκηνή με τις τσάντες τους «ΟΧΙ»
     show_in_gallery: true
   - image: /images/gallery/photo-03.jpg
     thumb: /images/gallery/thumbs/photo-03.jpg
-    caption: "Exploring a museum on a class field trip"
-    caption_el: "Εκπαιδευτική εκδρομή σε μουσείο"
-    category: ""
+    caption: Exploring a museum on a class field trip
+    caption_el: Εκπαιδευτική εκδρομή σε μουσείο
     show_in_gallery: true
   - image: /images/gallery/photo-04.jpg
     thumb: /images/gallery/thumbs/photo-04.jpg
-    caption: "Gathered for worship in a full church"
-    caption_el: "Όλοι μαζί στη Θεία Λειτουργία"
-    category: ""
+    caption: Gathered for worship in a full church
+    caption_el: Όλοι μαζί στη Θεία Λειτουργία
     show_in_gallery: true
   - image: /images/gallery/photo-05.jpg
     thumb: /images/gallery/thumbs/photo-05.jpg
-    caption: "Little angels at the Christmas program"
-    caption_el: "Αγγελάκια στη χριστουγεννιάτικη γιορτή"
-    category: ""
+    caption: Little angels at the Christmas program
+    caption_el: Αγγελάκια στη χριστουγεννιάτικη γιορτή
     show_in_gallery: true
   - image: /images/gallery/photo-06.jpg
     thumb: /images/gallery/thumbs/photo-06.jpg
-    caption: "Masks on for Apokries, the Greek carnival"
-    caption_el: "Με τις μάσκες μας για τις Απόκριες"
-    category: ""
+    caption: Masks on for Apokries, the Greek carnival
+    caption_el: Με τις μάσκες μας για τις Απόκριες
     show_in_gallery: true
   - image: /images/gallery/photo-07.jpg
     thumb: /images/gallery/thumbs/photo-07.jpg
-    caption: "Receiving a blessing at the start of the school year"
-    caption_el: "Ο Αγιασμός για τη νέα σχολική χρονιά"
-    category: ""
+    caption: Receiving a blessing at the start of the school year
+    caption_el: Ο Αγιασμός για τη νέα σχολική χρονιά
     show_in_gallery: true
   - image: /images/gallery/photo-08.jpg
     thumb: /images/gallery/thumbs/photo-08.jpg
-    caption: "Singing the kalanta, with a traditional Christmas boat"
-    caption_el: "Λέμε τα κάλαντα με το παραδοσιακό καραβάκι"
-    category: ""
+    caption: Singing the kalanta, with a traditional Christmas boat
+    caption_el: Λέμε τα κάλαντα με το παραδοσιακό καραβάκι
     show_in_gallery: true
   - image: /images/gallery/photo-09.jpg
     thumb: /images/gallery/thumbs/photo-09.jpg
-    caption: "Proudly carrying the Greek School banner"
-    caption_el: "Περήφανοι με το λάβαρο του Ελληνικού Σχολείου"
-    category: ""
+    caption: Proudly carrying the Greek School banner
+    caption_el: Περήφανοι με το λάβαρο του Ελληνικού Σχολείου
     show_in_gallery: true
   - image: /images/gallery/photo-10.jpg
     thumb: /images/gallery/thumbs/photo-10.jpg
-    caption: "Greek-flag cookies and the flyer for the new school year"
-    caption_el: "Μπισκότα με την ελληνική σημαία και η αφίσα της νέας σχολικής χρονιάς"
-    category: ""
+    caption: Greek-flag cookies and the flyer for the new school year
+    caption_el: Μπισκότα με την ελληνική σημαία και η αφίσα της νέας σχολικής χρονιάς
     show_in_gallery: true
   - image: /images/gallery/photo-11.jpg
     thumb: /images/gallery/thumbs/photo-11.jpg
-    caption: "Exploring the world together around the globe"
-    caption_el: "Ταξιδεύουμε στον κόσμο γύρω από την υδρόγειο"
-    category: ""
+    caption: Exploring the world together around the globe
+    caption_el: Ταξιδεύουμε στον κόσμο γύρω από την υδρόγειο
     show_in_gallery: true
   - image: /images/gallery/photo-12.jpg
     thumb: /images/gallery/thumbs/photo-12.jpg
-    caption: "Marching in Chicago's Greektown"
-    caption_el: "Παρελαύνουμε στο Greektown του Σικάγου"
-    category: ""
+    caption: Marching in Chicago's Greektown
+    caption_el: Παρελαύνουμε στο Greektown του Σικάγου
     show_in_gallery: true
   - image: /images/gallery/photo-13.jpg
     thumb: /images/gallery/thumbs/photo-13.jpg
-    caption: "A lesson about our church with Father"
-    caption_el: "Μαθαίνουμε για την εκκλησία μας με τον ιερέα"
-    category: ""
+    caption: A lesson about our church with Father
+    caption_el: Μαθαίνουμε για την εκκλησία μας με τον ιερέα
     show_in_gallery: true
   - image: /images/gallery/photo-14.jpg
     thumb: /images/gallery/thumbs/photo-14.jpg
-    caption: "Students listening in church"
-    caption_el: "Οι μαθητές μας μέσα στον ναό"
-    category: ""
+    caption: Students listening in church
+    caption_el: Οι μαθητές μας μέσα στον ναό
     show_in_gallery: true
   - image: /images/gallery/photo-15.jpg
     thumb: /images/gallery/thumbs/photo-15.jpg
-    caption: "Starting our «Ταξίδι στη Γλώσσα», a journey into the Greek language"
-    caption_el: "Ξεκινάμε το «Ταξίδι στη Γλώσσα»"
-    category: ""
+    caption: Starting our «Ταξίδι στη Γλώσσα», a journey into the Greek language
+    caption_el: Ξεκινάμε το «Ταξίδι στη Γλώσσα»
     show_in_gallery: true
   - image: /images/gallery/photo-16.jpg
     thumb: /images/gallery/thumbs/photo-16.jpg
-    caption: "Families gathered for a presentation"
-    caption_el: "Οικογένειες συγκεντρωμένες σε μια παρουσίαση"
-    category: ""
+    caption: Families gathered for a presentation
+    caption_el: Οικογένειες συγκεντρωμένες σε μια παρουσίαση
     show_in_gallery: true
   - image: /images/gallery/photo-17.jpg
     thumb: /images/gallery/thumbs/photo-17.jpg
-    caption: "A small-group lesson in the classroom"
-    caption_el: "Μάθημα σε μικρή ομάδα στην τάξη"
-    category: ""
+    caption: A small-group lesson in the classroom
+    caption_el: Μάθημα σε μικρή ομάδα στην τάξη
     show_in_gallery: true
   - image: /images/gallery/photo-18.jpg
     thumb: /images/gallery/thumbs/photo-18.jpg
-    caption: "Working on our Greek worksheets"
-    caption_el: "Δουλεύουμε τις ασκήσεις μας στα ελληνικά"
-    category: ""
+    caption: Working on our Greek worksheets
+    caption_el: Δουλεύουμε τις ασκήσεις μας στα ελληνικά
     show_in_gallery: true
   - image: /images/gallery/photo-19.jpg
     thumb: /images/gallery/thumbs/photo-19.jpg
-    caption: "Class time in the Greek School room"
-    caption_el: "Ώρα μαθήματος στην αίθουσα του σχολείου"
-    category: ""
+    caption: Class time in the Greek School room
+    caption_el: Ώρα μαθήματος στην αίθουσα του σχολείου
     show_in_gallery: true
   - image: /images/gallery/photo-20.jpg
     thumb: /images/gallery/thumbs/photo-20.jpg
-    caption: "Picking up our «passports» for the journey into Greek"
-    caption_el: "Παίρνουμε τα «διαβατήρια» για το ταξίδι στην ελληνική γλώσσα"
-    category: ""
+    caption: Picking up our «passports» for the journey into Greek
+    caption_el: Παίρνουμε τα «διαβατήρια» για το ταξίδι στην ελληνική γλώσσα
     show_in_gallery: true
   - image: /images/gallery/photo-21.jpg
     thumb: /images/gallery/thumbs/photo-21.jpg
-    caption: "Watching a presentation about the Greek islands"
-    caption_el: "Παρακολουθούμε μια παρουσίαση για τα ελληνικά νησιά"
-    category: ""
+    caption: Watching a presentation about the Greek islands
+    caption_el: Παρακολουθούμε μια παρουσίαση για τα ελληνικά νησιά
     show_in_gallery: true
   - image: /images/gallery/photo-22.jpg
     thumb: /images/gallery/thumbs/photo-22.jpg
-    caption: "Students and families in the fellowship hall"
-    caption_el: "Μαθητές και οικογένειες στην αίθουσα της κοινότητας"
-    category: ""
+    caption: Students and families in the fellowship hall
+    caption_el: Μαθητές και οικογένειες στην αίθουσα της κοινότητας
     show_in_gallery: true
   - image: /images/gallery/photo-23.jpg
     thumb: /images/gallery/thumbs/photo-23.jpg
-    caption: "Before class in the fellowship hall"
-    caption_el: "Πριν από το μάθημα στην αίθουσα της κοινότητας"
-    category: ""
+    caption: Before class in the fellowship hall
+    caption_el: Πριν από το μάθημα στην αίθουσα της κοινότητας
     show_in_gallery: true
   - image: /images/gallery/photo-24.jpg
     thumb: /images/gallery/thumbs/photo-24.jpg
-    caption: "A full hall of Greek School families"
-    caption_el: "Η αίθουσα γεμάτη με οικογένειες του Ελληνικού Σχολείου"
-    category: ""
+    caption: A full hall of Greek School families
+    caption_el: Η αίθουσα γεμάτη με οικογένειες του Ελληνικού Σχολείου
     show_in_gallery: true
